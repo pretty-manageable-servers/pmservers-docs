@@ -12,8 +12,8 @@ Bud is a personal assistant in Slopbot. It is off until you turn it on. When it 
 Bud reads only these things:
 
 - Its timer. A sprout wakes on the interval it was approved with, never more often than the [limit](#limits).
-- Your @mentions of Slopbot, plus the 5 messages before each mention.
-- Your personal connectors, such as the ones you have linked in the web console.
+- Messages in a Discord server that @mention you, plus the 5 messages before each mention.
+- Your personal connectors. You add them in **Settings > Bud** in the web console.
 
 Bud never watches whole channels.
 
@@ -21,7 +21,7 @@ Bud never watches whole channels.
 
 A sprout is a goal that Bud works on over time, for example "check my open pull requests each morning and tell me what needs review."
 
-Bud proposes a sprout. It does nothing for it until you approve it. You can see proposals in the web console and in a DM from Bud. When you approve a sprout, you also approve how often it wakes. You can pause, change or cancel a sprout at any time.
+Bud proposes a sprout. It does nothing for it until you approve it. You see proposals on the Bud page in the web console. When you approve a sprout, you also approve how often it wakes. You can pause, change or cancel a sprout at any time.
 
 ## Reads and approvals
 
@@ -57,6 +57,6 @@ When you reach a usage limit, Bud pauses your sprouts until the window resets. T
 
 ## Turn Bud off
 
-You can turn Bud off in your Bud settings in the web console.
+You can turn Bud off in **Settings > Bud** in the web console.
 
 A server admin can also turn off Bud's wakes on mentions in a server with the `assistant_mentions` server setting.
