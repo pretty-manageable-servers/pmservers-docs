@@ -15,6 +15,7 @@ A private chat is a conversation between you and Slopbot. Only you can open it.
 - A message can have up to 8,000 characters.
 - A message can have up to 10 images. Each image can be up to 25 MiB. Use PNG, JPEG, GIF or WebP.
 - Each chat can have its own reasoning effort: Provider default, Low, Medium or Extra high. A chat with no choice uses Medium.
+- Turn on **Pro** next to the effort picker for harder tasks. See [Pro mode](/slopbot/pro-mode/).
 - Slopbot can read and search in a private chat. It cannot change anything there.
 
 ## Channel transcripts
