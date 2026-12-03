@@ -31,6 +31,7 @@ Members see usage as a percent of each limit. Members do not see money amounts. 
 - Slopbot tells you when you can try again.
 - A run that started before the limit can go a small amount past it. This is the grace.
 - When a run goes past the grace, Slopbot stops its later tool rounds.
+- [Pro mode](/slopbot/pro-mode/) uses 2x usage. If you reach a limit during a Pro answer, Slopbot stops using tools and writes a short final answer that says what is not finished.
 
 ## Resets
 
