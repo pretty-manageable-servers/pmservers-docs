@@ -45,14 +45,16 @@ The console and `pms network show` list the origin for each service:
 
 | Service | Origin |
 |---|---|
-| Container | `http://<container name>:<port>` |
+| Container | `http://<internal address>:<port>` |
 | Database | `tcp://<database service>:5432` |
+
+The internal address is the container name and project slug, for example `web-shop`. Routes made before the move with the plain container name, such as `http://web:3000`, keep working.
 
 ## 4. Add public hostnames in Cloudflare
 
 In your tunnel, add a public hostname for each service. Set the service to the origin that PMServers shows.
 
-- For a container, use an HTTP origin, for example `http://web:3000`.
+- For a container, use an HTTP origin, for example `http://web-shop:3000`.
 - For a database, use a TCP origin, for example `tcp://<database service>:5432`.
 
 Use Cloudflare Access to protect each hostname. Add a policy that allows only the people who must connect. Without an Access policy, anyone who can reach the hostname can try to connect.
