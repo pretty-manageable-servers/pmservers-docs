@@ -36,15 +36,19 @@ With the API, send `ports` as a list of numbers. In an update, `"ports": []` rem
 
 ## Connect to a port
 
-A container with ports gets an internal name. The name is the container name. The container page shows it as **Internal address**. The API returns it as `internal_host`.
+A container with ports gets an internal name. The name is the container name, then a dash, then the project slug. The container page shows it as **Internal address**. The API returns it as `internal_host`. Copy it from there.
 
-Other containers in the same project connect to `<internal_host>:<port>`. Example: the container `search` has port `8080`. Another container in the project uses:
+Other containers in the same project connect to `<internal_host>:<port>`. Example: the container `search` in the project "Shop" has port `8080`. Another container in the project uses:
 
 ```
-http://search:8080
+http://search-shop:8080
 ```
 
 A container with no ports has no internal name. `internal_host` is `null`.
+
+### After the move to namespaces
+
+Before the move, the internal name was only the container name. We moved each account to its own namespace and added the project slug to the name. We changed the old names in your container environment variables and emailed the account owners. If your code or config files still use the old name, change it to the new name. A network connector (Cloudflare tunnel) route that uses the old name, such as `http://search:8080`, keeps working.
 
 ## Same project only
 

@@ -15,7 +15,7 @@ Base URL: `https://api.pmservers.org/v1`. Auth: the console sign-in token or a [
 |---|---|---|
 | `GET` | `/me` | Your user ID, email and plan. |
 | `GET` | `/catalog` | Regions, container sizes, database sizes and AI models. |
-| `GET` | `/account/access` | Your container access: `access` (`none`, `pending`, `approved`, `rejected`), `runtime` (`gvisor` or `native`), `vcluster` (`none`, `creating`, `ready`, `failed`, `deleting`), `reason`, `note`, `requested_at`, `decided_at`. |
+| `GET` | `/account/access` | Your container access: `access` (`none`, `pending`, `approved`, `rejected`), `runtime` (`gvisor` or `native`), `space` (`none`, `creating`, `ready`, `failed`, `deleting`, `moving`), `reason`, `note`, `requested_at`, `decided_at`. `space` is the state of your account's namespace. `moving` means the account is moving to its own namespace. The `vcluster` field is deprecated. It has the same states as `space` except `moving`, and it will be removed in a later release. Use `space`. |
 | `POST` | `/account/access/request` | Request container access. Body: `{"reason": "..."}` (1 to 1000 characters). `409` if the request is pending or approved. |
 
 ## Projects

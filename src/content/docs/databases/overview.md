@@ -31,7 +31,7 @@ The database is ready in about 1 minute.
 
 | Field | Value |
 |---|---|
-| Host | Shown in the console. It ends in `.svc.cluster.local`. |
+| Host | Shown in the console and as `host` in the API. It has the form `<database id>.pms-acct-<hex>.svc.cluster.local`, with `_` in the database ID changed to `-`. Copy it from the console or the API. Do not build it yourself. |
 | Port | `5432` |
 | Database | `app` |
 | User | `app` |
